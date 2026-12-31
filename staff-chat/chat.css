@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+  font: 1rem/1.6 "BIZ UDPGothic", "Yu Gothic UI", system-ui, sans-serif;
+  color: #171613;
+  background: #fff9e8;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+header {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .6rem;
+  padding: 1rem max(1rem, calc((100% - 56rem) / 2));
+  background: #ffd553;
+  border-bottom: 3px solid #171613;
+}
+h1, h2, p { margin: 0 0 .65rem; }
+h1 { margin: 0; font-size: 1.55rem; }
+header a { color: inherit; font-weight: 700; }
+h2 { font-size: 1.2rem; }
+main { padding: 1rem; margin: .5rem auto; max-width: 58rem; }
+.panel {
+  padding: clamp(.8rem, 3vw, 1.5rem);
+  background: white;
+  border: 3px solid #171613;
+  border-radius: .5rem;
+  box-shadow: .3rem .35rem 0 #171613;
+}
+.bar, form { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.bar { justify-content: space-between; }
+.toolbar { margin-block: .8rem; }
+form {
+  border-top: 2px solid #171613;
+  padding-top: .8rem;
+}
+form > label, form > p { flex-basis: 100%; }
+button, input, textarea {
+  border-radius: .3rem;
+  padding: .6rem .8rem;
+  border: 2px solid #171613;
+  color: inherit;
+  background: white;
+  font: inherit;
+}
+button {
+  font-weight: 700;
+  cursor: pointer;
+  background: #ffe18b;
+  box-shadow: .15rem .16rem 0 #171613;
+  min-height: 2.7rem;
+}
+button:disabled { opacity: .55; cursor: default; }
+textarea { resize: vertical; flex: 1 0 100%; min-height: 5.5rem; }
+:focus-visible { outline: 3px solid #1268a8; outline-offset: 3px; }
+#messages, #staff-list { padding: 0; list-style: none; }
+#messages > li, #staff-list > li {
+  margin-block: .5rem;
+  padding: .8rem;
+  background: #f5f8ff;
+  border: 2px solid #171613;
+  border-radius: .35rem;
+}
+#messages p, #pinned p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-block: .35rem;
+}
+#messages time { margin-inline-start: .6rem; color: #42474e; }
+#pinned { padding: .65rem; background: #fff1b5; border: 2px solid #171613; }
+#usage { font-size: .9rem; }
+#staff-form label { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+#staff-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+details { margin-top: 1rem; }
+summary { cursor: pointer; }
+@media (max-width: 32rem) {
+  main { padding: .65rem .85rem .85rem .65rem; }
+  .toolbar > label, .toolbar input { display: block; width: 100%; }
+}
+
