@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>プライバシーについて | 相談支援</title>
+  <style>
+    body { margin: 0 auto; max-width: 700px; padding: 20px; font: 16px/1.7 system-ui, sans-serif; color: #201b14; background: #fff9ea; }
+    h1 { padding: 12px 18px; margin-top: 0; border: 3px solid; box-shadow: 4px 4px; background: #ffda4c; font-size: 1.5rem; }
+    a { color: #3f2a0d; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プライバシーについて</h1>
+    <p>相談支援の帳票エディターと音声処理のDrive中継は試験運用中です。架空データで確認してください。</p>
+    <h2>Google Driveへのアクセス</h2>
+    <p>利用者がDrive中継に接続すると、Googleの認可画面が開きます。中継用に本アプリが作成したファイルとフォルダへの限定的な権限を要求します。アプリはGoogleアカウントのパスワードを入力させません。Googleのアクセストークンは画面の接続中だけ保持します。</p>
+    <h2>録音、文字起こし、下書き</h2>
+    <p>録音や処理データは、中継専用の合言葉で端末上で暗号化し、指定のGoogle Driveを経由します。事業所の処理用PCで復号して文字起こしし、暗号化した結果を返します。Driveには処理IDと暗号化ファイルが残ります。中継フォルダの保管期間と削除は管理者が管理します。</p>
+    <p>AI下書きを作るときは、担当者が最終確認画面に表示された利用者データの送信を承認した後、事業所PCからOpenAIへ送ります。送信前に個人を特定する記述を確認してください。外部サービスでの取り扱いは、事業所が設定したアカウントの契約やサービス設定に従います。</p>
+    <h2>端末上の保存</h2>
+    <p>帳票を保存するときは、暗号化ファイルのダウンロード先を確認してください。すでに端末に保存したファイルは、Driveから切断しても残ります。このページには独自のアクセス解析を組み込んでいません。</p>
+    <p>中継へのアクセスや削除に関する問い合わせは、中継設定を配布した事業所の管理者に連絡してください。</p>
+    <p><a href="./">アプリのホームを開く</a></p>
+  </main>
+</body>
+</html>
